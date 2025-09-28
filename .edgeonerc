@@ -1,0 +1,20 @@
+{
+  "version": "1.0",
+  "project": {
+    "name": "star-wars-shooter-game",
+    "type": "static"
+  },
+  "build": {
+    "command": "npm run build",
+    "outputDirectory": "dist"
+  },
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ],
+  "env": {
+    "NODE_ENV": "production"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "cleanupPeriodDays": 30,
+  "env": {},
+  "includeCoAuthoredBy": false,
+  "enabledMcpjsonServers": [
+    "edgeone-pages-mcp-server",
+    "http-server"
+  ],
+  "disabledMcpjsonServers": []
+}

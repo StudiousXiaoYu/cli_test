@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "edgeone-pages-mcp-server": {
+      "timeout": 600,
+      "command": "npx",
+      "args": [
+        "edgeone-pages-mcp-fullstack"
+      ],
+      "type": "stdio"
+    },
+    "http-server": {
+      "args": [],
+      "url": "https://mcp-on-edge.edgeone.site/mcp-server",
+      "type": "http"
+    }
+  }
+}

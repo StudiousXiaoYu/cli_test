@@ -1,0 +1,20 @@
+{
+  "name": "star-wars-shooter-game",
+  "version": "1.0.0",
+  "description": "A Star Wars themed shooting game built with HTML5 Canvas and JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server -c-1 -p 3000",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "powershell -Command \"New-Item -ItemType Directory -Force -Path dist; Copy-Item -Recurse -Force assets dist/; Copy-Item -Recurse -Force src dist/; Copy-Item -Recurse -Force styles dist/; Copy-Item index.html dist/\"",
+    "deploy": "npm run build",
+    "lint": "npx eslint src/**/*.js"
+  },
+  "keywords": ["game", "star-wars", "canvas", "html5", "javascript", "shooting-game"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "http-server": "^14.0.0"
+  }
+}
